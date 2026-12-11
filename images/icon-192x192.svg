@@ -1,0 +1,28 @@
+<svg xmlns="http://w3.org" width="192" height="192" viewBox="0 0 512 512">
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="240" fill="#1E293B" />
+  
+  <!-- Tail Feathers -->
+  <path d="M125 270 L70 245 L95 295 L65 320 L135 315 Z" fill="#F59E0B" />
+  
+  <!-- Bird Body & Head -->
+  <path d="M150 280 C150 180, 210 120, 285 120 C345 120, 385 165, 385 225 C385 265, 370 300, 345 335 C315 375, 255 395, 195 385 C155 378, 130 345, 130 310 C130 295, 140 285, 150 280 Z" fill="#FACC15" />
+  
+  <!-- Belly Highlight -->
+  <path d="M295 240 C345 240, 375 275, 355 320 C335 360, 275 380, 235 370 C275 345, 295 295, 295 240 Z" fill="#FEF08A" />
+  
+  <!-- Wing -->
+  <path d="M185 245 C225 235, 275 255, 285 295 C290 320, 260 345, 215 340 C175 335, 155 305, 165 270 C170 255, 178 247, 185 245 Z" fill="#EAB308" />
+  
+  <!-- Beak (Upper & Lower) -->
+  <path d="M380 195 L445 215 L382 232 Z" fill="#F97316" />
+  <path d="M382 232 L430 242 L378 250 Z" fill="#EA580C" />
+  
+  <!-- Eye -->
+  <circle cx="330" cy="185" r="18" fill="#0F172A" />
+  <circle cx="336" cy="179" r="6" fill="#FFFFFF" />
+  
+  <!-- Cheek Blush -->
+  <ellipse cx="345" cy="222" rx="14" ry="8" fill="#FB923C" opacity="0.6" />
+</svg>
+
